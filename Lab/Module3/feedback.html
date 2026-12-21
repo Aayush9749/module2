@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Feedback Form</title>
+  </head>
+  <body>
+
+      <h1>Feedback Form</h1>
+     
+
+    <main>
+      <form method="POST" >
+          <input type="text" name="name" required>
+
+          <input required  type="email"   name="email">
+
+        Rate the course:
+        <input  type="radio" name="rating" value="1" >
+        <input  type="radio" name="rating" value="2" >
+        <input  type="radio" name="rating" value="3" >
+        <input  type="radio" name="rating" value="4" >
+        <input  type="radio" name="rating" value="5" >
+
+        What did you like about the course?
+
+          <input type="checkbox" id="ads" name="choice" value="ads" />
+          <label for="ads">Social Media Ads</label>
+
+          <input
+            type="checkbox"
+            id="recommendation"
+            name="choice"
+            value="recommendation"
+          />
+          <label for="recommendation">Personal Recommendation</label>
+          
+          <input type="checkbox" id="location" name="choice" value="location" />
+          <label for="location">Location</label>
+
+          <input
+            checked
+            type="checkbox"
+            id="reputation"
+            name="choice"
+            value="reputation"
+          />
+          <label for="reputation">Reputation</label>
+          
+          <input type="checkbox" id="price" name="choice" value="price" />
+          <label for="price">Price</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Ratings</legend>
+
+          <label for="service">How was the service?</label>
+
+          <select name="service" id="service">
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option selected value="excellent">Excellent</option>
+          </select>
+
+          <label for="food">How was the food?</label>
+
+          <select name="food" id="food">
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option selected value="excellent">Excellent</option>
+          </select>
+        </fieldset>
+
+        <label for="comments">Other Comments?</label>
+        <textarea cols="30" rows="10" name="comments" id="comments"></textarea>
+
+        
+      </form>
+    </main>
+  </body>
+</html>
