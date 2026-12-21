@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Membership</title>
+</head>
+<body>
+    <form method="get">
+        <fieldset>
+            <legend>Member Details</legend>
+            <label for="name">Full name: </label>
+            <input type="text" name="name" id="name" placeholder="Your name"><br><br>
+            <label for="dob">Date of birth: </label>
+        <input type="date" name="dob" id="dob"><br><br>
+        <label >Member type:</label>
+        <input type="radio" id="student" name="type">
+        <label for="student">Student</label>
+        <input type="radio" id="teacher" name="type">
+        <label for="teacher">Teacher</label>
+        </fieldset>
+
+    
+
+          <fieldset>
+            <legend>Prefernces</legend>
+            <label>Favourite sections:</label>
+        <input type="checkbox" id="it" name="sections" value="it">
+        <label for="it">IT</label>
+        <input type="checkbox" id="novels" name="sections" value="novels">
+        <label for="novels">Novels</label>
+        <input type="checkbox" id="science" name="sections" value="science">
+        <label for="science">Science</label><br><br>
+
+        <label for="plan">Plan: </label>
+
+          <select name="plan" id="plan">
+            <option value="1">1 month</option>
+            <option value="3">3 months</option>
+            <option selected value="6">6 months</option>
+    
+            <option  value="12">12 months</option>
+          </select><br><br>
+        <label for="note">Note:</label>
+          <textarea id="note" name="note"></textarea><br><br>
+            
+           <label for="photo">Photo</label>
+            <input type="file" id="photo" name="photo" accept="image/*"><br><br>
+        </fieldset>
+        <br><br>
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+</body>
+</html>

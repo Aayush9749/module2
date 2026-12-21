@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File upload</title>
+</head>
+<body>
+    <form get="post">
+        <h1>Job Application</h1>
+        Name:<input type="text" name="name"><br><br>
+        Phone number: <input type="tel" name="number" maxlength="10" ><br><br>
+        Email: <input type="email" name="email" ><br><br>
+
+
+        Upload Cv: <input type="file" name="cv"  accept=".pdf,.doc,.docx"><br><br>
+        Upload Photo: <input type="file" name="photo" accept="image/*"><br><br>
+        <input type="hidden" name="jobcode" readonly>
+        <input type ="submit"  value="Apply now">
+        <input type ="reset"  value="Clear">
+        <!--post= sends form data in the request body and file upload requires post-->
+    </form>
+
+</html>
+</body>
+</html>
